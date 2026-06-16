@@ -22,6 +22,6 @@ It is intended to demonstrate the concepts of Object Oriented Programming (OOP) 
 
 ##  Requirements
 - Java 8 or later
-- Command-line interface or IDE (NetBeans, IntelliJ, Eclipse)
+- Command-line interface or IDE (NetBeans, IntelliJ, Eclipse).
 
 
